@@ -42,8 +42,4 @@ describe("API tests", () => {
             message: "Access granted"
         })
     })
-
-    it("should fail CI test", () => {
-    expect(1).toBe(2);
-});
 })
